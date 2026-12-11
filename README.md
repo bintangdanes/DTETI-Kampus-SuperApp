@@ -16,3 +16,9 @@ Pastikan Anda mengikuti semua instruksi dengan seksama, terutama terkait penamaa
 Semoga berhasil! 🚀
 'n-Nama Fitur:Reminder Tugas 'n-Deskripsi Singkat: Mencatat dan Mengurutkan Daftar Tugas Mahasiswa berdasarkan tanggal Deadline 'n-Target Pengguna Utama: Mahasiswa 'n-Value Proposition: Meningkatkan Ketepatan Tugas 'n-Diajukan oleh:541599 'n-Kategori Ide Fitur: A. Akademik & Pembelajaran
 'n-Nama Fitur:Reminder Tugas 'n-Deskripsi Singkat: Mencatat dan Mengurutkan Daftar Tugas Mahasiswa berdasarkan tanggal Deadline 'n-Target Pengguna Utama: Mahasiswa 'n-Value Proposition: Meningkatkan Ketepatan Tugas 'n-Diajukan oleh:541599 'n-Kategori Ide Fitur: A. Akademik & Pembelajaran
+Nama Fitur:Reminder Tugas
+Deskripsi Singkat: Mencatat dan Mengurutkan Daftar Tugas Mahasiswa berdasarkan tanggal Deadline
+Target Pengguna Utama: Mahasiswa
+Value Proposition: Meningkatkan Ketepatan Tugas
+Diajukan oleh:541599
+Kategori Ide Fitur: A. Akademik & Pembelajaran
